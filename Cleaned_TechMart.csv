@@ -1,0 +1,304 @@
+Order_ID,Customer_Name,Product,Category,Brand,Price,Quantity,City,State,Order_Date,Delivery_Status,Rating,Review,Payment_Mode
+ORD1001,  Anjali Gupta  ,Laptop,Electronics,HP,32598,2,Pune,MH,27-01-2025,Cancelled,2,Poor Quality (Returned),UPI
+ORD1002,Deepak Jain,Printer,Office,Canon,4405,1,Bhopal,MP,01-03-2025,Cancelled,2,Amazing (5 Stars),UPI
+ORD1003,Harsh Agrawal,Mouse,Accessories,Logitech,29393,4,Jaipur,RJ,13-03-2025,Delivered,5,Average Quality (Late Delivery),Debit Card
+ORD1004,Pooja Yadav,Monitor,Electronics,Dell,28721,3,Delhi,Delhi,24-01-2025,Pending,1,Good Product (Satisfied),Credit Card
+ORD1005,Arjun Mehta,Smart Watch,Electronics,Apple,6195,4,Pune,MH,01-02-2025,Pending,5,Good Product (Satisfied),Net Banking
+ORD1006,Vivek Joshi,Smart Watch,Electronics,Apple,76174,2,Nagpur,MH,12-01-2025,Cancelled,1,Very Nice (Recommended),Credit Card
+ORD1007,Priya Singh,Mouse,Accessories,Logitech,50323,3,Indore,MP,12-06-2025,Pending,4,Average Quality (Late Delivery),Credit Card
+ORD1008,Arjun Mehta,Mouse,Accessories,Logitech,9858,5,Pune,MH,17-05-2025,Cancelled,2,Very Nice (Recommended),Cash
+ORD1009,Simran Kaur,Printer,Office,Canon,73500,2,Pune,MH,15-01-2025,Delivered,3,Excellent Product (Fast Delivery),Credit Card
+ORD1010,Neha Soni,Monitor,Electronics,Dell,28153,5,Indore,MP,24-02-2025,Cancelled,3,Nice Product (Value for Money),Debit Card
+ORD1011,Simran Kaur,Keyboard,Accessories,Logitech,18801,2,Pune,MH,18-05-2025,Pending,5,Amazing (5 Stars),Debit Card
+ORD1012,Deepak Jain,Printer,Office,Canon,29246,2,Nagpur,MH,07-05-2025,Delivered,5,Excellent Product (Fast Delivery),UPI
+ORD1013,Rohit Patel,Keyboard,Accessories,Logitech,78672,1,Jaipur,RJ,08-04-2025,Cancelled,4,Nice Product (Value for Money),Net Banking
+ORD1014,Nikita Rao,Headphone,Accessories,Sony,15514,5,Bhopal,MP,14-06-2025,Pending,3,Good Product (Satisfied),Credit Card
+ORD1015,Mohit Gupta,Keyboard,Accessories,Logitech,925,3,Hyderabad,TS,15-02-2025,Cancelled,5,Good Product (Satisfied),Credit Card
+ORD1016,Riya Tiwari,Smart Watch,Electronics,Apple,20532,3,Mumbai,MH,11-02-2025,Cancelled,,Poor Quality (Returned),UPI
+ORD1017,Sakshi Sharma,Tablet,Electronics,Apple,3052,1,Hyderabad,TS,20-03-2025,Delivered,3,Excellent Product (Fast Delivery),Cash
+ORD1018,Deepak Jain,Mobile,Electronics,Samsung,64199,1,Indore,MP,02-02-2025,Delivered,5,Nice Product (Value for Money),Net Banking
+ORD1019,Sneha Jain,Monitor,Electronics,Dell,28260,5,Jaipur,RJ,21-03-2025,Pending,2,Bad Packaging (Delayed),Debit Card
+ORD1020,Riya Tiwari,Speaker,Accessories,Boat,32993,2,Indore,MP,28-03-2025,Delivered,1,Amazing (5 Stars),Net Banking
+ORD1021,Karan Shah,Smart Watch,Electronics,Apple,1442,1,Mumbai,MH,28-02-2025,Delivered,1,Excellent Product (Fast Delivery),Credit Card
+ORD1022,Priya Singh,Headphone,Accessories,Sony,37000,4,Mumbai,MH,19-05-2025,Delivered,2,Amazing (5 Stars),Net Banking
+ORD1023,Akash Dubey,Mouse,Accessories,Logitech,53854,2,Hyderabad,TS,25-01-2025,Cancelled,1,Excellent (Must Buy),Credit Card
+ORD1024,  Mohit Gupta  ,Printer,Office,Canon,7600,1,Hyderabad,TS,14-04-2025,Cancelled,1,Bad Packaging (Delayed),UPI
+ORD1025,Karan Shah,Mouse,Accessories,Logitech,70792,4,Mumbai,MH,19-04-2025,Delivered,2,Worth Buying (Happy Customer),Debit Card
+ORD1026,Karan Shah,Mobile,Electronics,Samsung,72632,1,Hyderabad,TS,16-06-2025,Cancelled,1,Excellent Product (Fast Delivery),UPI
+ORD1027,Karan Shah,Keyboard,Accessories,Logitech,64153,4,Jaipur,RJ,13-04-2025,Delivered,2,Average Quality (Late Delivery),Debit Card
+ORD1028,Rahul Sharma,Printer,Office,Canon,60138,3,Pune,MH,28-06-2025,Cancelled,4,Poor Quality (Returned),Debit Card
+ORD1029,Rohit Patel,Mouse,Accessories,Logitech,29034,1,Pune,MH,19-05-2025,Delivered,5,Bad Packaging (Delayed),UPI
+ORD1030,Aman Verma,Smart Watch,Electronics,Apple,66409,5,Hyderabad,TS,15-01-2025,Cancelled,2,Good Product (Satisfied),Cash
+ORD1031,Priya Singh,Smart Watch,Electronics,Apple,31328,4,Indore,MP,26-05-2025,Delivered,1,Amazing (5 Stars),Net Banking
+ORD1032,Aman Verma,Smart Watch,Electronics,Apple,55448,5,Indore,MP,14-05-2025,Pending,5,Worth Buying (Happy Customer),Cash
+ORD1033,Pooja Yadav,Mouse,Accessories,Logitech,52376,2,Pune,MH,28-04-2025,Pending,3,Good Product (Satisfied),UPI
+ORD1034,Simran Kaur,Smart Watch,Electronics,Apple,10102,5,Indore,MP,10-05-2025,Pending,2,Average Quality (Late Delivery),Credit Card
+ORD1035,Priya Singh,Mouse,Accessories,Logitech,37853,2,Nagpur,MH,20-05-2025,Cancelled,4,Worth Buying (Happy Customer),Net Banking
+ORD1036,Riya Tiwari,Laptop,Electronics,HP,14077,2,Pune,MH,30-01-2025,Delivered,3,Poor Quality (Returned),Cash
+ORD1037,Nikita Rao,Monitor,Electronics,Dell,45442,2,Mumbai,MH,10-05-2025,Pending,3,Worth Buying (Happy Customer),UPI
+ORD1038,Priya Singh,Printer,Office,Canon,6278,1,Pune,MH,03-02-2025,Cancelled,3,Worth Buying (Happy Customer),Cash
+ORD1039,Simran Kaur,Headphone,Accessories,Sony,74019,1,Jaipur,RJ,20-01-2025,Cancelled,1,Average Quality (Late Delivery),Net Banking
+ORD1040,Aman Verma,Tablet,Electronics,Apple,56833,2,Delhi,Delhi,20-03-2025,Pending,1,Excellent Product (Fast Delivery),Credit Card
+ORD1041,Aditi Mishra,Mouse,Accessories,Logitech,46857,5,Indore,MP,08-06-2025,Cancelled,4,Average Quality (Late Delivery),Cash
+ORD1042,Sneha Jain,Keyboard,Accessories,Logitech,3748,2,Jaipur,RJ,16-04-2025,Cancelled,3,Very Nice (Recommended),Credit Card
+ORD1043,Sneha Jain,Mobile,Electronics,Samsung,5575,4,Jaipur,RJ,21-02-2025,Pending,2,Bad Packaging (Delayed),Credit Card
+ORD1044,Karan Shah,Mouse,Accessories,Logitech,25813,4,Bhopal,MP,13-03-2025,Delivered,3,Worth Buying (Happy Customer),Credit Card
+ORD1045,Riya Tiwari,Printer,Office,Canon,4117,1,Nagpur,MH,15-02-2025,Cancelled,3,Worth Buying (Happy Customer),UPI
+ORD1046,Anjali Gupta,Smart Watch,Electronics,Apple,45809,3,Jaipur,RJ,05-06-2025,Cancelled,4,Good Product (Satisfied),Debit Card
+ORD1047,  Deepak Jain  ,Mouse,Accessories,Logitech,6317,4,Pune,MH,14-05-2025,Cancelled,1,Very Nice (Recommended),Credit Card
+ORD1048,Mohit Gupta,Mobile,Electronics,Samsung,41645,1,Nagpur,MH,10-05-2025,Pending,3,Excellent (Must Buy),Credit Card
+ORD1049,Neha Soni,Monitor,Electronics,Dell,25644,4,Delhi,Delhi,23-06-2025,Cancelled,4,Average Quality (Late Delivery),Net Banking
+ORD1050,Deepak Jain,Monitor,Electronics,Dell,72319,1,Jaipur,RJ,15-03-2025,Delivered,3,Excellent (Must Buy),Net Banking
+ORD1051,Sakshi Sharma,Tablet,Electronics,Apple,58405,4,Hyderabad,TS,11-05-2025,Pending,2,Average Quality (Late Delivery),UPI
+ORD1052,Vivek Joshi,Headphone,Accessories,Sony,12740,2,Nagpur,MH,27-02-2025,Delivered,3,Average Quality (Late Delivery),UPI
+ORD1053,Aman Verma,Mouse,Accessories,Logitech,10045,4,Hyderabad,TS,11-06-2025,Cancelled,4,Very Nice (Recommended),Debit Card
+ORD1054,Akash Dubey,Printer,Office,Canon,19842,1,Mumbai,MH,19-04-2025,Delivered,1,Average Quality (Late Delivery),Net Banking
+ORD1055,Simran Kaur,Laptop,Electronics,HP,16406,4,Mumbai,MH,29-04-2025,Cancelled,2,Poor Quality (Returned),Net Banking
+ORD1056,Sakshi Sharma,Tablet,Electronics,Apple,66662,4,Hyderabad,TS,25-04-2025,Delivered,5,Nice Product (Value for Money),Debit Card
+ORD1057,Nikita Rao,Mouse,Accessories,Logitech,68827,4,Pune,MH,12-03-2025,Pending,2,Good Product (Satisfied),Credit Card
+ORD1058,Karan Shah,Monitor,Electronics,Dell,42404,5,Nagpur,MH,05-02-2025,Delivered,1,Very Nice (Recommended),Debit Card
+ORD1059,Rohit Patel,Mouse,Accessories,Logitech,54877,4,Indore,MP,19-05-2025,Pending,3,Excellent (Must Buy),UPI
+ORD1060,Aditi Mishra,Printer,Office,Canon,77056,1,Jaipur,RJ,08-04-2025,Pending,5,Excellent Product (Fast Delivery),Credit Card
+ORD1061,Vivek Joshi,Printer,Office,Canon,71045,5,Jaipur,RJ,26-02-2025,Pending,5,Very Nice (Recommended),Credit Card
+ORD1062,Mohit Gupta,Speaker,Accessories,Boat,51468,3,Bhopal,MP,12-02-2025,Pending,4,Average Quality (Late Delivery),Net Banking
+ORD1063,Harsh Agrawal,Laptop,Electronics,HP,78080,5,Jaipur,RJ,22-01-2025,Cancelled,1,Excellent (Must Buy),Cash
+ORD1064,Simran Kaur,Keyboard,Accessories,Logitech,34599,4,Bhopal,MP,24-02-2025,Pending,3,Bad Packaging (Delayed),Credit Card
+ORD1065,Neha Soni,Monitor,Electronics,Dell,33565,1,Jaipur,RJ,05-01-2025,Cancelled,4,Poor Quality (Returned),UPI
+ORD1066,Arjun Mehta,Mouse,Accessories,Logitech,5776,1,Indore,MP,21-02-2025,Delivered,2,Amazing (5 Stars),Cash
+ORD1067,Karan Shah,Keyboard,Accessories,Logitech,15493,5,Hyderabad,TS,30-04-2025,Cancelled,2,Worth Buying (Happy Customer),Credit Card
+ORD1068,Sneha Jain,Smart Watch,Electronics,Apple,21965,3,Indore,MP,28-01-2025,Cancelled,,Excellent Product (Fast Delivery),Credit Card
+ORD1069,Deepak Jain,Printer,Office,Canon,26495,1,Jaipur,RJ,26-06-2025,Cancelled,5,Very Nice (Recommended),UPI
+ORD1070,  Vivek Joshi  ,Smart Watch,Electronics,Apple,74677,1,Indore,MP,17-05-2025,Pending,3,Bad Packaging (Delayed),UPI
+ORD1071,Riya Tiwari,Tablet,Electronics,Apple,55557,4,Bhopal,MP,21-04-2025,Pending,1,Nice Product (Value for Money),Cash
+ORD1072,Mohit Gupta,Keyboard,Accessories,Logitech,71039,4,Pune,MH,22-04-2025,Cancelled,4,Amazing (5 Stars),Credit Card
+ORD1073,Pooja Yadav,Mouse,Accessories,Logitech,37059,4,Indore,MP,29-04-2025,Cancelled,2,Amazing (5 Stars),Debit Card
+ORD1074,Pooja Yadav,Laptop,Electronics,HP,43100,2,Hyderabad,TS,24-02-2025,Pending,4,Worth Buying (Happy Customer),Credit Card
+ORD1075,Nikita Rao,Smart Watch,Electronics,Apple,73348,1,Pune,MH,18-02-2025,Delivered,5,Very Nice (Recommended),Debit Card
+ORD1076,Akash Dubey,Headphone,Accessories,Sony,62902,4,Mumbai,MH,05-01-2025,Delivered,4,Worth Buying (Happy Customer),Cash
+ORD1077,Neha Soni,Mouse,Accessories,Logitech,76725,3,Pune,MH,22-05-2025,Cancelled,4,Bad Packaging (Delayed),Debit Card
+ORD1078,Harsh Agrawal,Tablet,Electronics,Apple,59973,3,Nagpur,MH,06-03-2025,Delivered,3,Good Product (Satisfied),Cash
+ORD1079,Pooja Yadav,Mobile,Electronics,Samsung,25605,2,Delhi,Delhi,12-03-2025,Cancelled,4,Amazing (5 Stars),Net Banking
+ORD1080,Sakshi Sharma,Monitor,Electronics,Dell,25943,3,Indore,MP,03-04-2025,Delivered,2,Worth Buying (Happy Customer),UPI
+ORD1081,Harsh Agrawal,Keyboard,Accessories,Logitech,6465,1,Pune,MH,16-03-2025,Cancelled,5,Average Quality (Late Delivery),Debit Card
+ORD1082,Anjali Gupta,Laptop,Electronics,HP,62024,4,Pune,MH,29-03-2025,Delivered,4,Excellent Product (Fast Delivery),Credit Card
+ORD1083,Akash Dubey,Mobile,Electronics,Samsung,53021,4,Indore,MP,28-05-2025,Cancelled,1,Excellent Product (Fast Delivery),Cash
+ORD1084,Rohit Patel,Smart Watch,Electronics,Apple,11664,2,Pune,MH,23-05-2025,Pending,1,Amazing (5 Stars),Net Banking
+ORD1085,Sakshi Sharma,Mouse,Accessories,Logitech,59549,4,Jaipur,RJ,31-05-2025,Pending,3,Worth Buying (Happy Customer),Net Banking
+ORD1086,Sakshi Sharma,Laptop,Electronics,HP,27735,2,Indore,MP,19-06-2025,Delivered,3,Average Quality (Late Delivery),Cash
+ORD1087,Sneha Jain,Headphone,Accessories,Sony,21017,1,Indore,MP,26-04-2025,Cancelled,4,Amazing (5 Stars),Debit Card
+ORD1088,Vivek Joshi,Laptop,Electronics,HP,38262,3,Mumbai,MH,19-01-2025,Cancelled,4,Very Nice (Recommended),Credit Card
+ORD1089,Deepak Jain,Mouse,Accessories,Logitech,15543,5,Jaipur,RJ,15-06-2025,Delivered,2,Worth Buying (Happy Customer),Cash
+ORD1090,Priya Singh,Laptop,Electronics,HP,40819,5,Delhi,Delhi,15-03-2025,Pending,5,Good Product (Satisfied),Debit Card
+ORD1091,Vivek Joshi,Printer,Office,Canon,66097,5,Pune,MH,23-04-2025,Delivered,4,Amazing (5 Stars),UPI
+ORD1092,Mohit Gupta,Tablet,Electronics,Apple,3890,1,Pune,MH,22-06-2025,Cancelled,2,Amazing (5 Stars),UPI
+ORD1093,  Nikita Rao  ,Smart Watch,Electronics,Apple,23462,4,Bhopal,MP,16-06-2025,Pending,5,Worth Buying (Happy Customer),Cash
+ORD1094,Deepak Jain,Printer,Office,Canon,12459,4,Hyderabad,TS,15-04-2025,Pending,3,Bad Packaging (Delayed),UPI
+ORD1095,Sneha Jain,Tablet,Electronics,Apple,65442,3,Jaipur,RJ,21-05-2025,Delivered,4,Nice Product (Value for Money),UPI
+ORD1096,Pooja Yadav,Monitor,Electronics,Dell,15694,4,Nagpur,MH,01-01-2025,Cancelled,5,Poor Quality (Returned),Debit Card
+ORD1097,Mohit Gupta,Laptop,Electronics,HP,68452,3,Mumbai,MH,08-05-2025,Cancelled,5,Nice Product (Value for Money),UPI
+ORD1098,Aditi Mishra,Monitor,Electronics,Dell,38252,4,Delhi,Delhi,01-02-2025,Delivered,4,Amazing (5 Stars),Cash
+ORD1099,Sneha Jain,Monitor,Electronics,Dell,72884,4,Bhopal,MP,27-02-2025,Delivered,1,Nice Product (Value for Money),UPI
+ORD1100,Rohit Patel,Speaker,Accessories,Boat,67198,3,Pune,MH,04-05-2025,Pending,4,Very Nice (Recommended),Debit Card
+ORD1101,Harsh Agrawal,Keyboard,Accessories,Logitech,25483,5,Jaipur,RJ,04-02-2025,Delivered,5,Worth Buying (Happy Customer),Debit Card
+ORD1102,Pooja Yadav,Headphone,Accessories,Sony,836,3,Pune,MH,31-05-2025,Cancelled,3,Nice Product (Value for Money),Cash
+ORD1103,Simran Kaur,Headphone,Accessories,Sony,45736,3,Hyderabad,TS,20-05-2025,Pending,5,Nice Product (Value for Money),Credit Card
+ORD1104,Aditi Mishra,Mouse,Accessories,Logitech,31113,4,Jaipur,RJ,23-03-2025,Cancelled,1,Nice Product (Value for Money),Debit Card
+ORD1105,Neha Soni,Keyboard,Accessories,Logitech,5352,2,Hyderabad,TS,01-06-2025,Pending,5,Good Product (Satisfied),Debit Card
+ORD1106,Anjali Gupta,Headphone,Accessories,Sony,2511,2,Hyderabad,TS,17-06-2025,Delivered,4,Good Product (Satisfied),Debit Card
+ORD1107,Nikita Rao,Tablet,Electronics,Apple,11027,3,Jaipur,RJ,08-04-2025,Pending,5,Nice Product (Value for Money),Net Banking
+ORD1108,Aman Verma,Smart Watch,Electronics,Apple,31271,3,Indore,MP,24-01-2025,Pending,2,Good Product (Satisfied),UPI
+ORD1109,Simran Kaur,Keyboard,Accessories,Logitech,4294,1,Pune,MH,15-01-2025,Pending,3,Bad Packaging (Delayed),Credit Card
+ORD1110,Mohit Gupta,Keyboard,Accessories,Logitech,70121,4,Mumbai,MH,24-06-2025,Delivered,5,Average Quality (Late Delivery),Cash
+ORD1111,Priya Singh,Smart Watch,Electronics,Apple,32066,4,Jaipur,RJ,06-02-2025,Delivered,5,Nice Product (Value for Money),Credit Card
+ORD1112,Simran Kaur,Monitor,Electronics,Dell,61481,3,Bhopal,MP,10-02-2025,Delivered,5,Nice Product (Value for Money),Credit Card
+ORD1113,Deepak Jain,Monitor,Electronics,Dell,33280,4,Jaipur,RJ,20-02-2025,Pending,3,Nice Product (Value for Money),UPI
+ORD1114,Karan Shah,Printer,Office,Canon,75841,3,Nagpur,MH,06-01-2025,Cancelled,3,Excellent (Must Buy),Credit Card
+ORD1115,Rahul Sharma,Smart Watch,Electronics,Apple,79982,4,Bhopal,MP,28-02-2025,Cancelled,3,Bad Packaging (Delayed),Cash
+ORD1116,  Aditi Mishra  ,Smart Watch,Electronics,Apple,18427,1,Pune,MH,21-03-2025,Pending,1,Excellent Product (Fast Delivery),Net Banking
+ORD1117,Arjun Mehta,Keyboard,Accessories,Logitech,39180,3,Indore,MP,14-02-2025,Delivered,4,Average Quality (Late Delivery),Net Banking
+ORD1118,Arjun Mehta,Headphone,Accessories,Sony,22067,3,Pune,MH,17-03-2025,Cancelled,4,Bad Packaging (Delayed),UPI
+ORD1119,Simran Kaur,Mobile,Electronics,Samsung,30071,4,Delhi,Delhi,04-04-2025,Delivered,5,Excellent (Must Buy),UPI
+ORD1120,Nikita Rao,Headphone,Accessories,Sony,60109,3,Indore,MP,30-05-2025,Pending,3,Bad Packaging (Delayed),UPI
+ORD1121,Karan Shah,Speaker,Accessories,Boat,74084,3,Bhopal,MP,26-02-2025,Cancelled,5,Good Product (Satisfied),Debit Card
+ORD1122,Vivek Joshi,Printer,Office,Canon,18820,1,Indore,MP,10-01-2025,Pending,,Nice Product (Value for Money),UPI
+ORD1123,Anjali Gupta,Mouse,Accessories,Logitech,51440,4,Delhi,Delhi,21-06-2025,Cancelled,3,Poor Quality (Returned),Debit Card
+ORD1124,Deepak Jain,Keyboard,Accessories,Logitech,13478,4,Jaipur,RJ,15-04-2025,Pending,5,Excellent Product (Fast Delivery),Credit Card
+ORD1125,Aditi Mishra,Speaker,Accessories,Boat,31447,3,Hyderabad,TS,25-06-2025,Pending,1,Poor Quality (Returned),Credit Card
+ORD1126,Aman Verma,Printer,Office,Canon,25378,1,Pune,MH,24-01-2025,Cancelled,4,Very Nice (Recommended),Net Banking
+ORD1127,Rahul Sharma,Laptop,Electronics,HP,32425,2,Nagpur,MH,22-02-2025,Delivered,5,Poor Quality (Returned),Cash
+ORD1128,Deepak Jain,Mouse,Accessories,Logitech,43564,2,Mumbai,MH,01-01-2025,Pending,5,Average Quality (Late Delivery),Cash
+ORD1129,Harsh Agrawal,Monitor,Electronics,Dell,14908,1,Delhi,Delhi,04-01-2025,Pending,2,Very Nice (Recommended),Net Banking
+ORD1130,Pooja Yadav,Laptop,Electronics,HP,35282,1,Delhi,Delhi,18-04-2025,Cancelled,2,Good Product (Satisfied),UPI
+ORD1131,Akash Dubey,Speaker,Accessories,Boat,67771,5,Nagpur,MH,26-04-2025,Cancelled,1,Very Nice (Recommended),Net Banking
+ORD1132,Aman Verma,Headphone,Accessories,Sony,60536,1,Pune,MH,03-05-2025,Pending,1,Excellent (Must Buy),UPI
+ORD1133,Akash Dubey,Speaker,Accessories,Boat,11089,3,Indore,MP,07-02-2025,Delivered,5,Average Quality (Late Delivery),Credit Card
+ORD1134,Sakshi Sharma,Smart Watch,Electronics,Apple,50425,5,Nagpur,MH,17-03-2025,Pending,5,Poor Quality (Returned),Net Banking
+ORD1135,Mohit Gupta,Mobile,Electronics,Samsung,72764,2,Indore,MP,26-04-2025,Delivered,4,Excellent (Must Buy),Credit Card
+ORD1136,Simran Kaur,Printer,Office,Canon,12963,3,Jaipur,RJ,22-03-2025,Cancelled,4,Worth Buying (Happy Customer),Credit Card
+ORD1137,Rohit Patel,Speaker,Accessories,Boat,12457,1,Indore,MP,21-04-2025,Delivered,1,Bad Packaging (Delayed),Cash
+ORD1138,Harsh Agrawal,Laptop,Electronics,HP,16521,4,Nagpur,MH,20-06-2025,Pending,3,Excellent Product (Fast Delivery),Credit Card
+ORD1139,  Sakshi Sharma  ,Monitor,Electronics,Dell,14079,5,Nagpur,MH,24-02-2025,Delivered,5,Nice Product (Value for Money),Cash
+ORD1140,Anjali Gupta,Tablet,Electronics,Apple,15558,3,Nagpur,MH,27-02-2025,Pending,5,Poor Quality (Returned),Net Banking
+ORD1141,Sakshi Sharma,Headphone,Accessories,Sony,35554,1,Bhopal,MP,11-03-2025,Cancelled,2,Worth Buying (Happy Customer),Credit Card
+ORD1142,Arjun Mehta,Laptop,Electronics,HP,19276,5,Delhi,Delhi,18-01-2025,Delivered,4,Excellent Product (Fast Delivery),UPI
+ORD1143,Riya Tiwari,Mouse,Accessories,Logitech,55528,4,Jaipur,RJ,10-02-2025,Pending,3,Worth Buying (Happy Customer),Credit Card
+ORD1144,Deepak Jain,Smart Watch,Electronics,Apple,7395,2,Indore,MP,08-06-2025,Delivered,2,Good Product (Satisfied),Credit Card
+ORD1145,Simran Kaur,Printer,Office,Canon,58439,4,Hyderabad,TS,25-02-2025,Cancelled,3,Good Product (Satisfied),Credit Card
+ORD1146,Mohit Gupta,Mobile,Electronics,Samsung,78243,4,Pune,MH,20-06-2025,Pending,5,Excellent Product (Fast Delivery),Cash
+ORD1147,Neha Soni,Smart Watch,Electronics,Apple,1507,2,Bhopal,MP,24-02-2025,Delivered,3,Worth Buying (Happy Customer),Credit Card
+ORD1148,Pooja Yadav,Mobile,Electronics,Samsung,65693,4,Bhopal,MP,03-02-2025,Pending,2,Poor Quality (Returned),Cash
+ORD1149,Riya Tiwari,Headphone,Accessories,Sony,9947,4,Nagpur,MH,22-04-2025,Delivered,1,Nice Product (Value for Money),UPI
+ORD1150,Pooja Yadav,Smart Watch,Electronics,Apple,75656,4,Jaipur,RJ,16-03-2025,Delivered,4,Excellent (Must Buy),UPI
+ORD1151,Pooja Yadav,Keyboard,Accessories,Logitech,47928,1,Hyderabad,TS,28-01-2025,Delivered,4,Excellent (Must Buy),Net Banking
+ORD1152,Neha Soni,Headphone,Accessories,Sony,52373,3,Indore,MP,26-02-2025,Pending,3,Average Quality (Late Delivery),UPI
+ORD1153,Riya Tiwari,Mobile,Electronics,Samsung,46293,3,Mumbai,MH,02-03-2025,Delivered,2,Average Quality (Late Delivery),Credit Card
+ORD1154,Aditi Mishra,Keyboard,Accessories,Logitech,10376,2,Delhi,Delhi,29-04-2025,Cancelled,4,Amazing (5 Stars),Debit Card
+ORD1155,Deepak Jain,Smart Watch,Electronics,Apple,41936,2,Nagpur,MH,18-01-2025,Pending,4,Nice Product (Value for Money),Credit Card
+ORD1156,Nikita Rao,Smart Watch,Electronics,Apple,46629,5,Bhopal,MP,21-03-2025,Pending,1,Nice Product (Value for Money),UPI
+ORD1157,Aman Verma,Tablet,Electronics,Apple,10557,1,Pune,MH,02-06-2025,Cancelled,5,Excellent (Must Buy),Debit Card
+ORD1158,Deepak Jain,Headphone,Accessories,Sony,59447,5,Bhopal,MP,24-03-2025,Cancelled,2,Nice Product (Value for Money),Net Banking
+ORD1159,Rohit Patel,Laptop,Electronics,HP,14066,3,Hyderabad,TS,10-05-2025,Cancelled,1,Average Quality (Late Delivery),UPI
+ORD1160,Karan Shah,Speaker,Accessories,Boat,69190,5,Hyderabad,TS,10-02-2025,Pending,5,Bad Packaging (Delayed),Credit Card
+ORD1161,Neha Soni,Printer,Office,Canon,78866,1,Nagpur,MH,17-01-2025,Pending,3,Good Product (Satisfied),Net Banking
+ORD1162,  Neha Soni  ,Monitor,Electronics,Dell,79497,2,Pune,MH,21-01-2025,Cancelled,3,Average Quality (Late Delivery),Credit Card
+ORD1163,Vivek Joshi,Printer,Office,Canon,78493,1,Delhi,Delhi,24-05-2025,Pending,3,Bad Packaging (Delayed),Cash
+ORD1164,Riya Tiwari,Mobile,Electronics,Samsung,67148,3,Jaipur,RJ,03-04-2025,Pending,1,Average Quality (Late Delivery),Cash
+ORD1165,Pooja Yadav,Speaker,Accessories,Boat,30193,2,Mumbai,MH,20-01-2025,Pending,2,Good Product (Satisfied),Net Banking
+ORD1166,Harsh Agrawal,Headphone,Accessories,Sony,44640,5,Bhopal,MP,02-06-2025,Pending,2,Average Quality (Late Delivery),Cash
+ORD1167,Sneha Jain,Smart Watch,Electronics,Apple,57866,1,Delhi,Delhi,04-04-2025,Cancelled,4,Very Nice (Recommended),Debit Card
+ORD1168,Sakshi Sharma,Monitor,Electronics,Dell,31171,5,Hyderabad,TS,21-03-2025,Pending,2,Very Nice (Recommended),Credit Card
+ORD1169,Deepak Jain,Speaker,Accessories,Boat,37432,4,Hyderabad,TS,16-05-2025,Pending,5,Average Quality (Late Delivery),Cash
+ORD1170,Sakshi Sharma,Keyboard,Accessories,Logitech,7339,4,Pune,MH,22-05-2025,Delivered,3,Poor Quality (Returned),UPI
+ORD1171,Vivek Joshi,Mobile,Electronics,Samsung,36255,4,Delhi,Delhi,07-02-2025,Pending,5,Good Product (Satisfied),Cash
+ORD1172,Simran Kaur,Tablet,Electronics,Apple,54881,1,Bhopal,MP,09-05-2025,Pending,4,Very Nice (Recommended),Debit Card
+ORD1173,Priya Singh,Tablet,Electronics,Apple,4194,3,Mumbai,MH,16-06-2025,Pending,1,Average Quality (Late Delivery),Cash
+ORD1174,Aman Verma,Monitor,Electronics,Dell,18691,4,Hyderabad,TS,07-06-2025,Delivered,4,Good Product (Satisfied),UPI
+ORD1175,Nikita Rao,Mouse,Accessories,Logitech,72432,5,Delhi,Delhi,19-04-2025,Delivered,5,Worth Buying (Happy Customer),Cash
+ORD1176,Vivek Joshi,Mobile,Electronics,Samsung,31752,4,Bhopal,MP,28-04-2025,Delivered,5,Good Product (Satisfied),Debit Card
+ORD1177,Sakshi Sharma,Headphone,Accessories,Sony,68051,5,Bhopal,MP,06-02-2025,Pending,2,Excellent (Must Buy),UPI
+ORD1178,Sakshi Sharma,Tablet,Electronics,Apple,75298,4,Mumbai,MH,20-06-2025,Cancelled,2,Good Product (Satisfied),Net Banking
+ORD1179,Arjun Mehta,Mobile,Electronics,Samsung,51677,4,Bhopal,MP,12-06-2025,Pending,1,Bad Packaging (Delayed),Credit Card
+ORD1180,Rahul Sharma,Tablet,Electronics,Apple,45693,2,Indore,MP,29-05-2025,Cancelled,1,Bad Packaging (Delayed),Cash
+ORD1181,Aman Verma,Tablet,Electronics,Apple,23449,4,Nagpur,MH,11-06-2025,Delivered,4,Average Quality (Late Delivery),UPI
+ORD1182,Simran Kaur,Laptop,Electronics,HP,26922,1,Pune,MH,11-01-2025,Pending,2,Worth Buying (Happy Customer),Net Banking
+ORD1183,Neha Soni,Headphone,Accessories,Sony,33702,1,Hyderabad,TS,15-03-2025,Pending,2,Excellent Product (Fast Delivery),Credit Card
+ORD1184,Nikita Rao,Mobile,Electronics,Samsung,57772,4,Nagpur,MH,09-04-2025,Pending,4,Average Quality (Late Delivery),Debit Card
+ORD1185,  Akash Dubey  ,Tablet,Electronics,Apple,11328,4,Pune,MH,21-04-2025,Cancelled,1,Average Quality (Late Delivery),Net Banking
+ORD1186,Vivek Joshi,Tablet,Electronics,Apple,10994,3,Indore,MP,20-03-2025,Pending,3,Amazing (5 Stars),Debit Card
+ORD1187,Sneha Jain,Speaker,Accessories,Boat,59106,1,Nagpur,MH,07-06-2025,Pending,3,Worth Buying (Happy Customer),UPI
+ORD1188,Priya Singh,Printer,Office,Canon,67751,2,Nagpur,MH,06-02-2025,Cancelled,1,Nice Product (Value for Money),UPI
+ORD1189,Rohit Patel,Mobile,Electronics,Samsung,48515,3,Mumbai,MH,26-05-2025,Delivered,4,Amazing (5 Stars),Cash
+ORD1190,Simran Kaur,Tablet,Electronics,Apple,58688,1,Nagpur,MH,05-02-2025,Cancelled,5,Bad Packaging (Delayed),Debit Card
+ORD1191,Pooja Yadav,Monitor,Electronics,Dell,15369,1,Mumbai,MH,08-05-2025,Cancelled,2,Excellent (Must Buy),Net Banking
+ORD1192,Anjali Gupta,Monitor,Electronics,Dell,58993,2,Pune,MH,15-03-2025,Cancelled,5,Nice Product (Value for Money),Cash
+ORD1193,Anjali Gupta,Keyboard,Accessories,Logitech,59750,2,Indore,MP,23-01-2025,Cancelled,4,Bad Packaging (Delayed),Credit Card
+ORD1194,Priya Singh,Headphone,Accessories,Sony,39815,2,Pune,MH,03-04-2025,Cancelled,2,Very Nice (Recommended),UPI
+ORD1195,Aditi Mishra,Keyboard,Accessories,Logitech,65252,1,Mumbai,MH,22-05-2025,Cancelled,3,Bad Packaging (Delayed),Debit Card
+ORD1196,Harsh Agrawal,Keyboard,Accessories,Logitech,9117,3,Indore,MP,03-05-2025,Cancelled,4,Excellent (Must Buy),Debit Card
+ORD1197,Deepak Jain,Mobile,Electronics,Samsung,42053,1,Delhi,Delhi,30-04-2025,Cancelled,4,Poor Quality (Returned),Credit Card
+ORD1198,Rohit Patel,Headphone,Accessories,Sony,17412,4,Delhi,Delhi,15-01-2025,Delivered,5,Poor Quality (Returned),Cash
+ORD1199,Vivek Joshi,Keyboard,Accessories,Logitech,42791,2,Delhi,Delhi,13-05-2025,Pending,3,Good Product (Satisfied),Credit Card
+ORD1200,Aditi Mishra,Headphone,Accessories,Sony,16906,3,Pune,MH,07-06-2025,Cancelled,,Good Product (Satisfied),Net Banking
+ORD1201,Sneha Jain,Smart Watch,Electronics,Apple,22939,5,Delhi,Delhi,28-03-2025,Cancelled,5,Excellent Product (Fast Delivery),UPI
+ORD1202,Priya Singh,Laptop,Electronics,HP,28131,5,Pune,MH,08-06-2025,Cancelled,4,Excellent Product (Fast Delivery),Debit Card
+ORD1203,Harsh Agrawal,Monitor,Electronics,Dell,63800,2,Pune,MH,18-03-2025,Pending,4,Good Product (Satisfied),UPI
+ORD1204,Sneha Jain,Speaker,Accessories,Boat,63971,4,Jaipur,RJ,29-03-2025,Cancelled,2,Average Quality (Late Delivery),Credit Card
+ORD1205,Pooja Yadav,Tablet,Electronics,Apple,17639,3,Jaipur,RJ,24-05-2025,Delivered,5,Bad Packaging (Delayed),Cash
+ORD1206,Simran Kaur,Mobile,Electronics,Samsung,59429,2,Pune,MH,25-01-2025,Delivered,2,Worth Buying (Happy Customer),Debit Card
+ORD1207,Sakshi Sharma,Printer,Office,Canon,21432,3,Mumbai,MH,22-03-2025,Delivered,5,Average Quality (Late Delivery),Debit Card
+ORD1208,  Riya Tiwari  ,Speaker,Accessories,Boat,40941,4,Hyderabad,TS,24-01-2025,Pending,1,Poor Quality (Returned),Debit Card
+ORD1209,Karan Shah,Mouse,Accessories,Logitech,6877,1,Nagpur,MH,07-05-2025,Cancelled,3,Nice Product (Value for Money),Credit Card
+ORD1210,Harsh Agrawal,Laptop,Electronics,HP,56982,2,Indore,MP,04-04-2025,Pending,3,Bad Packaging (Delayed),UPI
+ORD1211,Neha Soni,Laptop,Electronics,HP,48016,5,Mumbai,MH,19-01-2025,Pending,3,Poor Quality (Returned),Debit Card
+ORD1212,Harsh Agrawal,Monitor,Electronics,Dell,17364,1,Indore,MP,06-04-2025,Pending,4,Poor Quality (Returned),Credit Card
+ORD1213,Rohit Patel,Mouse,Accessories,Logitech,66046,1,Jaipur,RJ,10-01-2025,Delivered,1,Bad Packaging (Delayed),Debit Card
+ORD1214,Riya Tiwari,Speaker,Accessories,Boat,79963,5,Delhi,Delhi,25-03-2025,Cancelled,2,Bad Packaging (Delayed),Cash
+ORD1215,Neha Soni,Smart Watch,Electronics,Apple,78320,3,Pune,MH,11-05-2025,Cancelled,5,Nice Product (Value for Money),Net Banking
+ORD1216,Vivek Joshi,Speaker,Accessories,Boat,48781,3,Bhopal,MP,17-04-2025,Cancelled,1,Worth Buying (Happy Customer),UPI
+ORD1217,Sakshi Sharma,Speaker,Accessories,Boat,76321,5,Pune,MH,14-01-2025,Cancelled,2,Nice Product (Value for Money),Cash
+ORD1218,Riya Tiwari,Smart Watch,Electronics,Apple,19869,2,Jaipur,RJ,27-05-2025,Cancelled,1,Good Product (Satisfied),Cash
+ORD1219,Rahul Sharma,Speaker,Accessories,Boat,55390,2,Nagpur,MH,26-06-2025,Delivered,4,Excellent (Must Buy),Net Banking
+ORD1220,Sakshi Sharma,Speaker,Accessories,Boat,18598,5,Bhopal,MP,24-05-2025,Pending,2,Nice Product (Value for Money),Net Banking
+ORD1221,Neha Soni,Tablet,Electronics,Apple,60749,5,Delhi,Delhi,20-05-2025,Pending,3,Worth Buying (Happy Customer),Net Banking
+ORD1222,Akash Dubey,Mouse,Accessories,Logitech,37069,5,Mumbai,MH,27-02-2025,Pending,3,Worth Buying (Happy Customer),Cash
+ORD1223,Akash Dubey,Tablet,Electronics,Apple,46218,5,Hyderabad,TS,15-03-2025,Delivered,3,Amazing (5 Stars),Net Banking
+ORD1224,Neha Soni,Printer,Office,Canon,19698,3,Nagpur,MH,15-03-2025,Cancelled,1,Good Product (Satisfied),Credit Card
+ORD1225,Simran Kaur,Monitor,Electronics,Dell,28547,2,Hyderabad,TS,11-03-2025,Cancelled,5,Worth Buying (Happy Customer),Cash
+ORD1226,Anjali Gupta,Smart Watch,Electronics,Apple,32279,1,Mumbai,MH,27-02-2025,Cancelled,5,Very Nice (Recommended),UPI
+ORD1227,Anjali Gupta,Printer,Office,Canon,62418,1,Nagpur,MH,02-01-2025,Cancelled,2,Average Quality (Late Delivery),Debit Card
+ORD1228,Akash Dubey,Speaker,Accessories,Boat,38149,3,Mumbai,MH,15-06-2025,Delivered,3,Good Product (Satisfied),Net Banking
+ORD1229,Karan Shah,Headphone,Accessories,Sony,23446,4,Bhopal,MP,10-01-2025,Pending,2,Nice Product (Value for Money),Cash
+ORD1230,Vivek Joshi,Laptop,Electronics,HP,39610,5,Bhopal,MP,28-01-2025,Pending,5,Worth Buying (Happy Customer),Debit Card
+ORD1231,  Harsh Agrawal  ,Headphone,Accessories,Sony,18089,5,Hyderabad,TS,11-03-2025,Delivered,4,Good Product (Satisfied),Credit Card
+ORD1232,Sneha Jain,Speaker,Accessories,Boat,24905,1,Pune,MH,17-03-2025,Cancelled,3,Very Nice (Recommended),Cash
+ORD1233,Sakshi Sharma,Printer,Office,Canon,68038,3,Jaipur,RJ,13-04-2025,Cancelled,1,Good Product (Satisfied),Cash
+ORD1234,Rohit Patel,Speaker,Accessories,Boat,33012,1,Nagpur,MH,09-04-2025,Delivered,3,Nice Product (Value for Money),Credit Card
+ORD1235,Pooja Yadav,Monitor,Electronics,Dell,34782,3,Bhopal,MP,16-01-2025,Cancelled,2,Good Product (Satisfied),Debit Card
+ORD1236,Vivek Joshi,Keyboard,Accessories,Logitech,66366,3,Jaipur,RJ,13-06-2025,Pending,1,Bad Packaging (Delayed),Net Banking
+ORD1237,Karan Shah,Mouse,Accessories,Logitech,63176,2,Delhi,Delhi,05-06-2025,Pending,4,Excellent (Must Buy),Net Banking
+ORD1238,Akash Dubey,Headphone,Accessories,Sony,32935,5,Mumbai,MH,15-05-2025,Pending,1,Poor Quality (Returned),Credit Card
+ORD1239,Priya Singh,Smart Watch,Electronics,Apple,8594,5,Indore,MP,21-02-2025,Cancelled,5,Poor Quality (Returned),Cash
+ORD1240,Sneha Jain,Tablet,Electronics,Apple,15735,2,Hyderabad,TS,06-05-2025,Delivered,5,Poor Quality (Returned),Debit Card
+ORD1241,Aman Verma,Speaker,Accessories,Boat,67772,4,Delhi,Delhi,25-05-2025,Delivered,4,Poor Quality (Returned),Debit Card
+ORD1242,Vivek Joshi,Laptop,Electronics,HP,33852,1,Jaipur,RJ,29-05-2025,Delivered,2,Excellent Product (Fast Delivery),Debit Card
+ORD1243,Arjun Mehta,Mobile,Electronics,Samsung,9546,4,Bhopal,MP,15-03-2025,Pending,1,Average Quality (Late Delivery),Cash
+ORD1244,Mohit Gupta,Tablet,Electronics,Apple,59290,4,Jaipur,RJ,21-01-2025,Cancelled,4,Poor Quality (Returned),Cash
+ORD1245,Arjun Mehta,Mobile,Electronics,Samsung,70919,4,Delhi,Delhi,02-02-2025,Cancelled,5,Very Nice (Recommended),UPI
+ORD1246,Rahul Sharma,Monitor,Electronics,Dell,71861,4,Hyderabad,TS,08-04-2025,Delivered,5,Very Nice (Recommended),Debit Card
+ORD1247,Arjun Mehta,Keyboard,Accessories,Logitech,25204,1,Pune,MH,19-06-2025,Pending,1,Amazing (5 Stars),UPI
+ORD1248,Karan Shah,Mouse,Accessories,Logitech,13724,5,Indore,MP,25-04-2025,Cancelled,1,Excellent Product (Fast Delivery),Cash
+ORD1249,Aman Verma,Printer,Office,Canon,31215,5,Hyderabad,TS,15-01-2025,Delivered,2,Poor Quality (Returned),Credit Card
+ORD1250,Karan Shah,Smart Watch,Electronics,Apple,76190,5,Nagpur,MH,02-03-2025,Pending,3,Average Quality (Late Delivery),Net Banking
+ORD1251,Karan Shah,Printer,Office,Canon,36564,1,Pune,MH,23-05-2025,Cancelled,,Average Quality (Late Delivery),Debit Card
+ORD1252,Harsh Agrawal,Speaker,Accessories,Boat,45643,4,Bhopal,MP,23-03-2025,Cancelled,5,Excellent (Must Buy),Debit Card
+ORD1253,Rohit Patel,Monitor,Electronics,Dell,24601,5,Jaipur,RJ,03-03-2025,Delivered,4,Worth Buying (Happy Customer),Cash
+ORD1254,  Simran Kaur  ,Laptop,Electronics,HP,55092,5,Jaipur,RJ,04-02-2025,Pending,5,Very Nice (Recommended),Credit Card
+ORD1255,Aditi Mishra,Tablet,Electronics,Apple,59454,3,Indore,MP,18-05-2025,Cancelled,1,Very Nice (Recommended),UPI
+ORD1256,Nikita Rao,Printer,Office,Canon,10039,2,Bhopal,MP,21-06-2025,Cancelled,5,Very Nice (Recommended),Debit Card
+ORD1257,Aditi Mishra,Tablet,Electronics,Apple,2509,2,Pune,MH,31-01-2025,Cancelled,2,Nice Product (Value for Money),Cash
+ORD1258,Sakshi Sharma,Mouse,Accessories,Logitech,31869,5,Jaipur,RJ,14-03-2025,Pending,3,Nice Product (Value for Money),Net Banking
+ORD1259,Arjun Mehta,Monitor,Electronics,Dell,47639,5,Pune,MH,30-04-2025,Delivered,4,Nice Product (Value for Money),Credit Card
+ORD1260,Aditi Mishra,Tablet,Electronics,Apple,54754,1,Nagpur,MH,26-02-2025,Cancelled,5,Average Quality (Late Delivery),UPI
+ORD1261,Nikita Rao,Headphone,Accessories,Sony,39191,2,Jaipur,RJ,26-03-2025,Delivered,2,Excellent (Must Buy),Net Banking
+ORD1262,Karan Shah,Speaker,Accessories,Boat,34228,4,Nagpur,MH,28-04-2025,Delivered,4,Bad Packaging (Delayed),Cash
+ORD1263,Rohit Patel,Headphone,Accessories,Sony,24623,5,Hyderabad,TS,15-05-2025,Delivered,1,Good Product (Satisfied),UPI
+ORD1264,Rahul Sharma,Printer,Office,Canon,30834,1,Delhi,Delhi,03-01-2025,Delivered,2,Poor Quality (Returned),Debit Card
+ORD1265,Arjun Mehta,Laptop,Electronics,HP,64444,1,Hyderabad,TS,17-05-2025,Cancelled,1,Excellent (Must Buy),UPI
+ORD1266,Rahul Sharma,Headphone,Accessories,Sony,70720,3,Pune,MH,09-05-2025,Cancelled,1,Excellent (Must Buy),Cash
+ORD1267,Anjali Gupta,Mobile,Electronics,Samsung,32084,2,Delhi,Delhi,15-05-2025,Pending,5,Bad Packaging (Delayed),Credit Card
+ORD1268,Neha Soni,Mobile,Electronics,Samsung,53718,4,Nagpur,MH,04-03-2025,Cancelled,5,Very Nice (Recommended),Credit Card
+ORD1269,Priya Singh,Laptop,Electronics,HP,53620,4,Indore,MP,22-05-2025,Pending,4,Excellent Product (Fast Delivery),UPI
+ORD1270,Sneha Jain,Mobile,Electronics,Samsung,57373,3,Hyderabad,TS,25-01-2025,Cancelled,5,Excellent Product (Fast Delivery),Cash
+ORD1271,Aditi Mishra,Smart Watch,Electronics,Apple,36032,1,Hyderabad,TS,25-06-2025,Pending,1,Poor Quality (Returned),Net Banking
+ORD1272,Aman Verma,Keyboard,Accessories,Logitech,2552,2,Nagpur,MH,06-02-2025,Cancelled,5,Excellent (Must Buy),UPI
+ORD1273,Vivek Joshi,Keyboard,Accessories,Logitech,74777,4,Mumbai,MH,26-03-2025,Pending,5,Average Quality (Late Delivery),UPI
+ORD1274,Riya Tiwari,Tablet,Electronics,Apple,13303,4,Bhopal,MP,20-01-2025,Pending,2,Amazing (5 Stars),Net Banking
+ORD1275,Sakshi Sharma,Printer,Office,Canon,4383,3,Nagpur,MH,06-05-2025,Delivered,4,Bad Packaging (Delayed),Net Banking
+ORD1276,Neha Soni,Printer,Office,Canon,77291,4,Delhi,Delhi,08-06-2025,Pending,1,Very Nice (Recommended),UPI
+ORD1277,  Priya Singh  ,Monitor,Electronics,Dell,50307,2,Delhi,Delhi,23-03-2025,Pending,4,Good Product (Satisfied),UPI
+ORD1278,Rahul Sharma,Monitor,Electronics,Dell,47675,3,Hyderabad,TS,03-02-2025,Delivered,1,Average Quality (Late Delivery),Debit Card
+ORD1279,Simran Kaur,Headphone,Accessories,Sony,14038,1,Jaipur,RJ,01-04-2025,Cancelled,1,Good Product (Satisfied),Net Banking
+ORD1280,Sakshi Sharma,Tablet,Electronics,Apple,2117,3,Jaipur,RJ,10-04-2025,Delivered,4,Poor Quality (Returned),Cash
+ORD1281,Deepak Jain,Headphone,Accessories,Sony,50403,2,Delhi,Delhi,10-03-2025,Pending,2,Worth Buying (Happy Customer),Debit Card
+ORD1282,Rohit Patel,Mobile,Electronics,Samsung,57473,3,Delhi,Delhi,18-03-2025,Pending,4,Good Product (Satisfied),Credit Card
+ORD1283,Nikita Rao,Mouse,Accessories,Logitech,78331,5,Hyderabad,TS,28-04-2025,Delivered,2,Average Quality (Late Delivery),Credit Card
+ORD1284,Rahul Sharma,Printer,Office,Canon,50292,3,Nagpur,MH,27-03-2025,Pending,4,Amazing (5 Stars),Cash
+ORD1285,Vivek Joshi,Tablet,Electronics,Apple,63284,3,Mumbai,MH,12-04-2025,Pending,2,Worth Buying (Happy Customer),Debit Card
+ORD1286,Deepak Jain,Mouse,Accessories,Logitech,49790,3,Nagpur,MH,04-04-2025,Delivered,4,Amazing (5 Stars),Cash
+ORD1287,Deepak Jain,Headphone,Accessories,Sony,72602,1,Delhi,Delhi,23-02-2025,Pending,4,Worth Buying (Happy Customer),UPI
+ORD1288,Mohit Gupta,Speaker,Accessories,Boat,40192,2,Delhi,Delhi,18-06-2025,Delivered,3,Excellent (Must Buy),Debit Card
+ORD1289,Priya Singh,Speaker,Accessories,Boat,76815,4,Hyderabad,TS,10-05-2025,Cancelled,5,Excellent (Must Buy),Net Banking
+ORD1290,Aman Verma,Tablet,Electronics,Apple,14835,2,Indore,MP,12-02-2025,Cancelled,3,Amazing (5 Stars),UPI
+ORD1291,Deepak Jain,Printer,Office,Canon,56920,1,Nagpur,MH,26-01-2025,Pending,1,Very Nice (Recommended),Net Banking
+ORD1292,Riya Tiwari,Headphone,Accessories,Sony,58929,3,Mumbai,MH,29-04-2025,Cancelled,4,Amazing (5 Stars),Net Banking
+ORD1293,Rohit Patel,Tablet,Electronics,Apple,63777,1,Bhopal,MP,17-04-2025,Delivered,3,Good Product (Satisfied),Cash
+ORD1294,Arjun Mehta,Monitor,Electronics,Dell,60181,2,Nagpur,MH,04-05-2025,Pending,5,Nice Product (Value for Money),UPI
+ORD1295,Simran Kaur,Speaker,Accessories,Boat,9304,3,Nagpur,MH,30-01-2025,Delivered,1,Bad Packaging (Delayed),UPI
+ORD1296,Sneha Jain,Mouse,Accessories,Logitech,72839,2,Delhi,Delhi,24-05-2025,Pending,3,Nice Product (Value for Money),Cash
+ORD1297,Neha Soni,Keyboard,Accessories,Logitech,57140,4,Delhi,Delhi,07-06-2025,Delivered,1,Nice Product (Value for Money),Net Banking
+ORD1298,Mohit Gupta,Printer,Office,Canon,28653,2,Bhopal,MP,30-06-2025,Delivered,3,Amazing (5 Stars),UPI
+ORD1299,Harsh Agrawal,Keyboard,Accessories,Logitech,43227,2,Nagpur,MH,30-01-2025,Pending,4,Nice Product (Value for Money),Net Banking
+ORD1300,  Pooja Yadav  ,Smart Watch,Electronics,Apple,51951,5,Jaipur,RJ,31-03-2025,Pending,1,Nice Product (Value for Money),Net Banking
+ORD1011,Simran Kaur,Keyboard,Accessories,Logitech,18801,2,Pune,MH,18-05-2025,Pending,5,Amazing (5 Stars),Debit Card
+ORD1012,Deepak Jain,Printer,Office,Canon,29246,2,Nagpur,MH,07-05-2025,Delivered,5,Excellent Product (Fast Delivery),UPI
+ORD1013,Rohit Patel,Keyboard,Accessories,Logitech,78672,1,Jaipur,RJ,08-04-2025,Cancelled,4,Nice Product (Value for Money),Net Banking
