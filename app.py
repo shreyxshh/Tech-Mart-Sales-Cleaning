@@ -250,6 +250,54 @@ elif use_sample:
 
 if raw_df is None:
     st.info("👈 Upload a CSV file from the sidebar (or check **'Use a small built-in sample'**) to get started.")
+
+    st.write("")
+    st.markdown("### 👀 Here's a taste of what you'll get")
+    st.caption("Demo visuals below use sample data — upload your own file to replace them with your real insights.")
+
+    demo_df = get_sample_df()
+    demo_df["Rating_filled"] = demo_df["Rating"].fillna(0)
+
+    d1, d2, d3 = st.columns(3)
+    with d1:
+        st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+        st.markdown("##### Sales by City")
+        fig_d1 = px.bar(demo_df, x="City", y="Price", color="City",
+                         color_discrete_sequence=px.colors.qualitative.Prism)
+        fig_d1.update_layout(template="plotly_dark", showlegend=False, height=280,
+                              plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                              margin=dict(t=10, b=10, l=10, r=10))
+        st.plotly_chart(fig_d1, use_container_width=True)
+        st.markdown("</div>", unsafe_allow_html=True)
+    with d2:
+        st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+        st.markdown("##### Category Mix")
+        fig_d2 = px.pie(demo_df, names="Category", hole=0.55,
+                         color_discrete_sequence=px.colors.qualitative.Prism)
+        fig_d2.update_layout(template="plotly_dark", height=280,
+                              plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                              margin=dict(t=10, b=10, l=10, r=10))
+        st.plotly_chart(fig_d2, use_container_width=True)
+        st.markdown("</div>", unsafe_allow_html=True)
+    with d3:
+        st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+        st.markdown("##### Ratings Before Cleaning")
+        fig_d3 = px.bar(demo_df, x="Customer_Name", y="Rating_filled", color="Rating_filled",
+                         color_continuous_scale=px.colors.sequential.Purp)
+        fig_d3.update_layout(template="plotly_dark", showlegend=False, height=280,
+                              plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                              margin=dict(t=10, b=10, l=10, r=10), coloraxis_showscale=False)
+        st.plotly_chart(fig_d3, use_container_width=True)
+        st.markdown("</div>", unsafe_allow_html=True)
+
+    st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+    f1, f2, f3, f4 = st.columns(4)
+    f1.markdown("🧹 **Auto-cleaning**<br><span style='color:#9a9ab5;'>Missing values, duplicates, text formatting — handled instantly</span>", unsafe_allow_html=True)
+    f2.markdown("📊 **Visual insights**<br><span style='color:#9a9ab5;'>Interactive charts for categories, cities & delivery status</span>", unsafe_allow_html=True)
+    f3.markdown("🔍 **Before/After view**<br><span style='color:#9a9ab5;'>Compare raw vs cleaned data side by side</span>", unsafe_allow_html=True)
+    f4.markdown("⬇️ **One-click export**<br><span style='color:#9a9ab5;'>Download cleaned data as CSV or TXT</span>", unsafe_allow_html=True)
+    st.markdown("</div>", unsafe_allow_html=True)
+
     st.stop()
 
 # ------------------------------------------------------------------
@@ -273,8 +321,8 @@ st.write("")
 # ------------------------------------------------------------------
 # TABS
 # ------------------------------------------------------------------
-tab_overview, tab_compare, tab_explore, tab_download = st.tabs(
-    ["✨ Cleaning Summary", "🔍 Before / After", "📊 Explore", "⬇️ Download"]
+tab_overview, tab_clean_viz, tab_compare, tab_explore, tab_download = st.tabs(
+    ["✨ Cleaning Summary", "🧪 Cleaning Visualized", "🔍 Before / After", "📊 Explore", "⬇️ Download"]
 )
 
 with tab_overview:
@@ -295,6 +343,125 @@ with tab_overview:
         "Missing values": cleaned_df.isna().sum().values,
     })
     st.dataframe(dtype_df, use_container_width=True, hide_index=True)
+    st.markdown("</div>", unsafe_allow_html=True)
+
+with tab_clean_viz:
+    st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+    st.markdown("#### Impact of cleaning, at a glance")
+    st.caption("Every chart below compares the raw upload against the cleaned output.")
+    st.markdown("</div>", unsafe_allow_html=True)
+
+    v1, v2 = st.columns(2)
+
+    with v1:
+        st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+        st.markdown("##### Row count: Raw vs Cleaned")
+        rows_df = pd.DataFrame({
+            "Stage": ["Raw", "Cleaned"],
+            "Rows": [len(raw_df), len(cleaned_df)]
+        })
+        fig_rows = px.bar(rows_df, x="Stage", y="Rows", color="Stage", text="Rows",
+                           color_discrete_map={"Raw": "#ff8906", "Cleaned": "#2cb67d"})
+        fig_rows.update_traces(textposition="outside")
+        fig_rows.update_layout(template="plotly_dark", showlegend=False, height=320,
+                                plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)")
+        st.plotly_chart(fig_rows, use_container_width=True)
+        st.markdown("</div>", unsafe_allow_html=True)
+
+    with v2:
+        st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+        st.markdown("##### Duplicate rows removed")
+        n_dupes = len(raw_df) - len(raw_df.drop_duplicates())
+        n_unique = len(raw_df) - n_dupes
+        dupe_df = pd.DataFrame({
+            "Type": ["Unique rows", "Duplicate rows removed"],
+            "Count": [n_unique, n_dupes]
+        })
+        fig_dupe = px.pie(dupe_df, names="Type", values="Count", hole=0.55,
+                           color="Type",
+                           color_discrete_map={"Unique rows": "#2cb67d", "Duplicate rows removed": "#ef4565"})
+        fig_dupe.update_layout(template="plotly_dark", height=320,
+                                plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)")
+        st.plotly_chart(fig_dupe, use_container_width=True)
+        st.markdown("</div>", unsafe_allow_html=True)
+
+    st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+    st.markdown("##### Missing values per column: before vs after")
+    missing_raw = raw_df.isna().sum()
+    missing_clean_cols = {}
+    for col in raw_df.columns:
+        mapped_col = "Customer" if (col == "Customer_Name" and "Customer" in cleaned_df.columns) else col
+        if mapped_col in cleaned_df.columns:
+            missing_clean_cols[col] = cleaned_df[mapped_col].isna().sum()
+        else:
+            missing_clean_cols[col] = np.nan  # column removed (e.g. Brand)
+
+    missing_compare = pd.DataFrame({
+        "Column": raw_df.columns,
+        "Missing (Raw)": missing_raw.values,
+        "Missing (Cleaned)": [missing_clean_cols[c] for c in raw_df.columns],
+    })
+    missing_melt = missing_compare.melt(id_vars="Column", var_name="Stage", value_name="Missing")
+    missing_melt = missing_melt[missing_melt["Missing"].notna()]
+    missing_melt = missing_melt[missing_melt["Missing"] > 0] if missing_melt["Missing"].sum() > 0 else missing_melt
+
+    if len(missing_melt) > 0:
+        fig_missing = px.bar(missing_melt, x="Column", y="Missing", color="Stage", barmode="group",
+                              color_discrete_map={"Missing (Raw)": "#ff8906", "Missing (Cleaned)": "#2cb67d"})
+        fig_missing.update_layout(template="plotly_dark", height=340,
+                                   plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)")
+        st.plotly_chart(fig_missing, use_container_width=True)
+    else:
+        st.success("No missing values found in this dataset — nothing to fix here! 🎉")
+    st.markdown("</div>", unsafe_allow_html=True)
+
+    cv1, cv2 = st.columns(2)
+    with cv1:
+        if "Customer" in cleaned_df.columns:
+            st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+            st.markdown("##### Customer text: Raw vs Cleaned (sample)")
+            src_col = "Customer_Name" if "Customer_Name" in raw_df.columns else ("Customer" if "Customer" in raw_df.columns else None)
+            if src_col:
+                sample_n = min(8, len(cleaned_df))
+                txt_compare = pd.DataFrame({
+                    "Raw": raw_df[src_col].astype(str).head(sample_n).values,
+                    "Cleaned": cleaned_df["Customer"].astype(str).head(sample_n).values,
+                })
+                st.dataframe(txt_compare, use_container_width=True, hide_index=True)
+            st.markdown("</div>", unsafe_allow_html=True)
+
+    with cv2:
+        if "Total_Amount" in cleaned_df.columns:
+            st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+            st.markdown("##### New column: Total_Amount distribution")
+            fig_total = px.histogram(cleaned_df, x="Total_Amount", nbins=20,
+                                      color_discrete_sequence=["#7f5af0"])
+            fig_total.update_layout(template="plotly_dark", height=300,
+                                     plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)")
+            st.plotly_chart(fig_total, use_container_width=True)
+            st.markdown("</div>", unsafe_allow_html=True)
+
+    st.markdown("<div class='section-card'>", unsafe_allow_html=True)
+    st.markdown("##### Columns removed / added")
+    raw_cols = set(raw_df.columns)
+    clean_cols = set(cleaned_df.columns)
+    removed_cols = raw_cols - clean_cols
+    added_cols = clean_cols - raw_cols
+    cc1, cc2 = st.columns(2)
+    with cc1:
+        st.markdown("**🗑️ Removed**")
+        if removed_cols:
+            for c in removed_cols:
+                st.markdown(f"<span class='step-badge' style='background:rgba(239,69,101,0.15); color:#ef4565; border-color:rgba(239,69,101,0.4);'>{c}</span>", unsafe_allow_html=True)
+        else:
+            st.caption("None")
+    with cc2:
+        st.markdown("**✨ Added**")
+        if added_cols:
+            for c in added_cols:
+                st.markdown(f"<span class='step-badge'>{c}</span>", unsafe_allow_html=True)
+        else:
+            st.caption("None")
     st.markdown("</div>", unsafe_allow_html=True)
 
 with tab_compare:
